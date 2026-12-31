@@ -28,17 +28,18 @@ header b{font:500 19px/1 Unbounded,sans-serif;letter-spacing:-.02em}
 header span{font-weight:600}
 .room{position:relative;flex:1 0 auto;display:flex;justify-content:center;align-items:flex-end;padding:78px 20px 0;background:radial-gradient(70% 90% at 50% 60%,#ff8a55,var(--wall) 70%);overflow:hidden}
 .room::after{content:"";position:absolute;inset:auto 0 0;height:74px;background:linear-gradient(#5a1220,var(--floor))}
-.screen{position:relative;z-index:1;width:min(1080px,100%,calc((100svh - 416px)*2.13));min-width:min(100%,560px);aspect-ratio:1280/600;margin-bottom:112px;border-radius:22px;background:#0b0508;padding:9px;box-shadow:0 0 0 1px #0003,0 30px 60px -20px #6b0f12aa}
+.screen{position:relative;z-index:1;width:min(1080px,100%,calc((100svh - 450px)*2.13));min-width:min(100%,560px);aspect-ratio:1280/600;margin-bottom:112px;border-radius:22px;background:#0b0508;padding:9px;box-shadow:0 0 0 1px #0003,0 30px 60px -20px #6b0f12aa}
 .screen video{display:block;width:100%;height:100%;object-fit:cover;border-radius:14px}
 .sofa{position:absolute;z-index:2;bottom:0;left:50%;width:min(600px,92vw);transform:translateX(-50%);display:block}
 main{padding:36px max(5vw,20px) 44px;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:20px 6vw;align-items:start;width:100%;margin-top:-1px;position:relative;background:var(--floor)}
 h1{margin:0;font:400 clamp(28px,3.3vw,46px)/1.12 Unbounded,sans-serif;letter-spacing:-.035em;text-wrap:balance}
 p{margin:0 0 20px;max-width:54ch}
+small{display:block;margin-top:18px;font-size:14px;color:#c9a397}
 nav{display:flex;flex-wrap:wrap;gap:12px}
 nav a{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:23px;font-weight:600;text-decoration:none;border:1.5px solid #ffeadb66;transition:background .2s,color .2s}
 nav a:first-child{background:var(--cream);border-color:var(--cream);color:var(--floor)}
 nav a:hover{background:var(--wall);border-color:var(--wall);color:var(--floor)}
-nav .mail{padding:0 8px;border-color:transparent;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}
+nav .mail{padding:0 2px;border-color:transparent;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}
 nav .mail:hover{background:none;border-color:transparent;color:#ff9a72}
 a:focus-visible{outline:3px solid #ffb199;outline-offset:3px}
 @media(max-width:760px){
@@ -53,7 +54,7 @@ a:focus-visible{outline:3px solid #ffb199;outline-offset:3px}
 <body>
 <header><b>Two Humans</b><span>Coming soon</span></header>
 <div class="room">
- <div class="screen"><video src="duel.mp4" poster="duel.jpg" autoplay muted loop playsinline aria-label="Two robots fighting in Two Robots: Unleashed"></video></div>
+ <div class="screen"><video poster="duel.jpg" autoplay muted loop playsinline aria-label="Clips from the Two Robots: Unleashed Featured Duel between MythicMaria and Jim Davis"><source src="duel-phone.mp4" type="video/mp4" media="(max-width:760px)"><source src="duel.mp4" type="video/mp4"></video></div>
  <svg class="sofa" viewBox="0 0 600 250" role="img" aria-label="Two people on a sofa, seen from behind, watching the screen">
   <defs>
    <linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#4a0f1c"/><stop offset="1" stop-color="#2a0710"/></linearGradient>
@@ -93,6 +94,7 @@ a:focus-visible{outline:3px solid #ffb199;outline-offset:3px}
    <a href="https://tworobots.com">See the game</a>
    <a class="mail" href="mailto:omar@twohumans.tv">omar@twohumans.tv</a>
   </nav>
+  <small>On screen: MythicMaria and Jim Davis, paid partners of Two Robots.</small>
  </div>
 </main>
 <script>

@@ -38,6 +38,8 @@ nav{display:flex;flex-wrap:wrap;gap:12px}
 nav a{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:23px;font-weight:600;text-decoration:none;border:1.5px solid #ffeadb66;transition:background .2s,color .2s}
 nav a:first-child{background:var(--cream);border-color:var(--cream);color:var(--floor)}
 nav a:hover{background:var(--wall);border-color:var(--wall);color:var(--floor)}
+nav .mail{padding:0 8px;border-color:transparent;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}
+nav .mail:hover{background:none;border-color:transparent;color:#ff9a72}
 a:focus-visible{outline:3px solid #ffb199;outline-offset:3px}
 @media(max-width:760px){
  .room{padding:74px 0 0;flex:none}
@@ -89,6 +91,7 @@ a:focus-visible{outline:3px solid #ffb199;outline-offset:3px}
   <nav aria-label="Links">
    <a href="https://discord.gg/52hGEDcqKh">Join the Discord</a>
    <a href="https://tworobots.com">See the game</a>
+   <a class="mail" href="mailto:omar@twohumans.tv">omar@twohumans.tv</a>
   </nav>
  </div>
 </main>
